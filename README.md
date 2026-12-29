@@ -1,117 +1,47 @@
-<div align="center">
-<img src="https://raw.githubusercontent.com/Ronaldo-0110/Sahaya-Jeon-Ronaldo/main/Linkedin1 (1).png" alt="Banner" />
+# Sahaya Jeon Ronaldo
 
+**Data QA Engineer at YipitData, working on LLM agents, RAG and Bayesian modelling**
 
+Bangalore, India · Open to Data Science, ML and AI Engineer roles
 
-  
-</div>
-
-# 👋 Hi, I'm Ronaldo!  
-🌟 **Aspiring Data Scientist | AI Enthusiast | LLM Researcher**
+[Portfolio](https://ronaldo-0110.github.io/portfolio/) · [Résumé](https://ronaldo-0110.github.io/portfolio/resume.pdf) · [LinkedIn](https://linkedin.com/in/sahaya-jeon-ronaldo) · [Email](mailto:ronaldosjr07@gmail.com)
 
 ---
 
-## 👩‍💻 About Me
-<div align="center">
-<img src="https://raw.githubusercontent.com/Ronaldo-0110/Sahaya-Jeon-Ronaldo/main/Ronaldo (1) (2).png" alt="About Me" />
-</div>
+### About
 
-I'm a driven Data Scientist with a passion for building innovative, real-world solutions. My expertise spans AI-powered recommendation systems, data visualization, synthetic data generation, and working with large language models (LLMs). With a deep interest in leveraging data to solve industry challenges, I have successfully executed projects in diverse domains, including healthcare, fashion, gaming, and finance.
+I work on data quality at YipitData, building automated validation pipelines and investigating anomalies in large datasets with Python, SQL and PySpark. Before that, at Publicis Groupe, I developed Bayesian marketing mix models in PyMC (R² up to 0.90) that informed media budget allocation.
 
----
+My projects here are mostly LLM applications: agents that call tools, and chatbots that cite their sources. I hold a Master of Data Science from CHRIST University and a B.Sc. in Mathematics from Loyola College.
 
-## 🚀 Technical Skills
-<div align="center">
-  
-</div>
+### Featured project
 
-- **Programming Languages**: Python, SQL  
-- **Frameworks**: TensorFlow, PyTorch, Hugging Face Transformers  
-- **Machine Learning**: Supervised Learning, Unsupervised Learning, Neural Networks, NLP  
-- **Data Visualization**: Tableau, Matplotlib, Seaborn  
-- **Deep Learning**: Transformer-based models, GPT, BERT  
-- **LLMs**: Fine-tuning, Prompt Engineering, Knowledge Distillation  
-- **Tools & Platforms**: Jupyter Notebooks, Anaconda, Visual Studio Code  
-- **Databases**: MySQL, PostgreSQL  
-- **Cloud Platforms**: AWS, Google Cloud  
+#### [Family Finance Agent](https://github.com/Ronaldo-0110/Family_finanace_agent)
 
----
+An AI agent that answers questions about a whole household's money, such as "Can we buy a 15 lakh car next year?"
 
-## 📂 Featured Projects
-<div align="center">
-  <img src="https://via.placeholder.com/600x200.png?text=Projects+Showcase" alt="Projects Showcase" />
-</div>
+- **Tools:** read-only SQL over transactions, search over policy and loan PDFs, a loan and investment calculator, and a month-by-month what-if simulator
+- **Evaluation:** passed 47 of 50 questions (94%) on its first full run, with the failures documented in the repo
+- **Data:** fully synthetic household, with planted problems for the agent to find
 
-### 1. **[Therapy Bot](https://github.com/Ronaldo-0110/Therapy-Bot)**  
-- Built an intelligent chatbot to provide mental health support.  
-- Integrated sentiment analysis, conversational AI, and fine-tuned transformer models for personalized interactions.
+`Python` `OpenAI function calling` `DuckDB` `Chroma` `Streamlit`
 
-### 2. **[FitMyStyle (Python-Django Project)](https://github.com/Ronaldo-0110/Fit-My-Style)**  
-- Developed a web application for the tailoring industry.  
-- Incorporated data-driven user interfaces and machine learning algorithms for style recommendations.
+### More projects
 
-### 3. **[Video Game Sales Analysis](https://github.com/Ronaldo-0110/Video-Game-Sales-Analysis)**  
-- Conducted a comprehensive analysis of video game sales data using **Tableau**.  
-- Provided actionable insights through interactive dashboards.
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Insurance Chatbot](https://github.com/Ronaldo-0110/insurance-chatbot) | Answers policy questions with cited sections. Supports voice, claim filing, policy upload, and Tamil, Hindi, Malayalam and Kannada | Python, FastEmbed, Whisper, Streamlit |
+| [FinBot](https://github.com/Ronaldo-0110/Financial-bot) | Turns bank statements into categorised spending, anomaly alerts, a PDF report and a RAG chatbot | Python, Llama 3.3 70B, FAISS, Streamlit |
+| [IntelliMedicare](https://github.com/Ronaldo-0110/Intelligent-Medicare) | Research demo for medical image classification, prescription reading and blood report analysis | TensorFlow, PyTorch, Gemini, Flask |
+| [PayBack](https://github.com/Ronaldo-0110/payback) | Offline-first app for splitting bills and tracking who owes you. No accounts, no server. [Live app](https://ronaldo-0110.github.io/payback/) | JavaScript, PWA |
+| [Job Application Mailer](https://github.com/Ronaldo-0110/automationjobapply) | Sends personalised applications from a CSV, with dry runs, pacing and duplicate protection | Python, FastAPI |
 
-### 4. **[Reversed Image Search Engine](https://github.com/Ronaldo-0110/image-Search-Engine**  
-- Built an image search engine leveraging **deep learning** models like VGG16 and ResNet50.  
-- Integrated text extraction using **Tesseract OCR** and external APIs for enhanced functionality.
+### Toolkit
 
-### 5. **[Synthetic Data Generation in Finance and Electricity](https://github.com/Ronaldo-0110/synthetic-data-generation)** *(Featured)*  
-- Designed models to generate realistic synthetic data for finance and electricity production.  
-- Focused on replicating real-world scenarios for privacy-preserving analytics.
-
-### 6. **[Food Recommendation System Based on Genetics](https://github.com/Ronaldo-0110/food-recommendation-genetics)** *(Featured)*  
-- Created a personalized food recommendation system by analyzing genetic data.  
-- Used machine learning to identify dietary preferences tailored to genetic profiles.
-  
-
----
-
-## 📈 My Goals
-<div align="center">
-  
-</div>
-
-- Join **AI Companies** to explore innovative applications of **Large Language Models (LLMs)** for solving industry problems.  
-- Expand expertise in NLP, synthetic data generation, and generative AI.  
-- Collaborate on cutting-edge projects that push the boundaries of AI and machine learning.  
-
----
-
-## 📫 Let's Connect!
-<div align="center">
-</div>
-
-- **LinkedIn**: [linkedin.com/in/ronaldo](https://linkedin.com/in/ronaldo)  
-- **Phone Number**:+91 9025243108*(if applicable)*  
-- **Email**: ronaldosjr07@gmail.com
- 
-
-
-
-
-
-
-
-
-
-
-
-<!--
-
-## Hi there 👋
-**Ronaldo-0110/Ronaldo-0110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Tools |
+| --- | --- |
+| **LLM applications** | RAG, tool-calling agents, evaluation, FAISS, Chroma, prompt engineering |
+| **Machine learning** | scikit-learn, TensorFlow, PyTorch, CNNs, OCR |
+| **Statistics** | PyMC, ArviZ, Bayesian modelling, scenario analysis |
+| **Data** | Python, SQL, Pandas, PySpark, DuckDB, MySQL |
+| **Apps and tooling** | FastAPI, Flask, Streamlit, Docker, Git |
